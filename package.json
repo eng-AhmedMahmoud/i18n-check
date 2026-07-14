@@ -1,0 +1,41 @@
+{
+  "name": "i18n-check",
+  "version": "0.1.0",
+  "description": "Catch translation drift before it ships. Compare locale JSON catalogs against a base locale and report missing, extra, and empty keys. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "i18n-check": "bin/cli.js"
+  },
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "i18n",
+    "l10n",
+    "translation",
+    "json",
+    "locale",
+    "cli",
+    "next-intl",
+    "i18next"
+  ],
+  "author": "Ahmed Mahmoud (Devya) <contact@devya.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eng-AhmedMahmoud/i18n-check.git"
+  },
+  "homepage": "https://devya.dev",
+  "dependencies": {}
+}

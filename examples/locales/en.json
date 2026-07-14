@@ -1,0 +1,20 @@
+{
+  "app": {
+    "name": "Devya",
+    "tagline": "We ship bilingual products."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "work": "Our Work",
+    "contact": "Contact"
+  },
+  "cta": {
+    "bookCall": "Book a call",
+    "getQuote": "Get a quote"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}
