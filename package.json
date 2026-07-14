@@ -31,7 +31,7 @@
     "i18next"
   ],
   "author": "Ahmed Mahmoud (Devya) <contact@devya.dev>",
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
   "repository": {
     "type": "git",
     "url": "https://github.com/eng-AhmedMahmoud/i18n-check.git"

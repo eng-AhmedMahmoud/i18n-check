@@ -2,7 +2,7 @@
 
 **Catch translation drift before it ships.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![License: GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](./LICENSE)
 [![Node >=18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
@@ -179,7 +179,7 @@ Keep it zero-dependency and Node-built-ins only. Add a test for any behavior cha
 
 ## License
 
-[MIT](./LICENSE) © 2026 Ahmed Mahmoud (Devya)
+[GPL-3.0-or-later](./LICENSE) © 2026 Ahmed Mahmoud (Devya)
 
 ---
 
